@@ -22,36 +22,56 @@ function walk(dir, out = []) {
   return out;
 }
 
+function normStatus(v) {
+  const s = String(v || "").toLowerCase().trim();
+  if (s === "ongoing" || s === "airing") return "Ongoing";
+  if (s === "completed" || s === "complete" || s === "ended" || s === "finished") return "Completed";
+  return "";
+}
+
+function statusFromSeasons(seasons) {
+  if (!Array.isArray(seasons) || !seasons.length) return "";
+  let hasCompleted = false;
+  for (const season of seasons) {
+    const st = String(season && season.status || "").toLowerCase();
+    if (st === "ongoing" || st === "airing") return "Ongoing";
+    if (st === "completed" || st === "complete" || st === "ended" || st === "finished") hasCompleted = true;
+  }
+  return hasCompleted ? "Completed" : "";
+}
+
 function addEntry(item, genres = []) {
   if (!String(item.poster || "").trim()) return;
   const shard = getShard(item.slug);
-  searchBuckets[shard].push({
+  const entry = {
     t: item.title,
     s: item.slug,
     p: item.poster || "",
-    y: item.type
-  });
+    y: item.type,
+    st: normStatus(item.status) || (item.type === "movie" ? "Movie" : "")
+  };
+  searchBuckets[shard].push(entry);
   for (const g of genres) {
     const key = g.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
     genreBuckets[key] ??= [];
-    genreBuckets[key].push({ t: item.title, s: item.slug, p: item.poster || "", y: item.type });
+    genreBuckets[key].push({ ...entry });
   }
   if (featured.length < 24) {
-    featured.push({ t: item.title, s: item.slug, p: item.poster || "", y: item.type });
+    featured.push({ ...entry });
   }
 }
 
 for (const file of walk(path.join(root, "anime"))) {
   if (path.basename(file) !== "m.json") continue;
   const meta = JSON.parse(fs.readFileSync(file, "utf8"));
-  addEntry({ slug: meta.id, title: meta.title, poster: meta.poster, type: "tv" }, meta.genres);
+  addEntry({ slug: meta.id, title: meta.title, poster: meta.poster, type: "tv", status: meta.status || statusFromSeasons(meta.seasons) }, meta.genres);
 }
 
 for (const file of walk(path.join(root, "movies"))) {
   if (!file.endsWith(".json")) continue;
   const movie = JSON.parse(fs.readFileSync(file, "utf8"));
   const slug = path.basename(file, ".json");
-  addEntry({ slug, title: movie.title, poster: movie.poster, type: "movie" }, movie.genres);
+  addEntry({ slug, title: movie.title, poster: movie.poster, type: "movie", status: movie.status || "Movie" }, movie.genres);
 }
 
 fs.mkdirSync(path.join(root, "index/search"), { recursive: true });
