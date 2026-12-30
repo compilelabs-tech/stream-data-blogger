@@ -4,7 +4,10 @@
   "title": "Solo Leveling",
   "type": "anime",
   "poster": "https://www.themoviedb.org/t/p/w600_and_h900_face/geCRueV3ElhRTr0xtJuEWJt6dJ1.jpg",
-  "genres": ["Action", "Fantasy"],
+  "genres": [
+    "Action",
+    "Fantasy"
+  ],
   "seasons": [
     {
       "id": "s1",
@@ -14,7 +17,12 @@
       "totalEpisodes": 12,
       "dir": "s1",
       "batches": [
-        { "label": "1 - 50", "file": "01.json", "start": 1, "end": 50 }
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
       ]
     },
     {
@@ -25,8 +33,14 @@
       "totalEpisodes": 13,
       "dir": "s2",
       "batches": [
-        { "label": "1 - 50", "file": "01.json", "start": 1, "end": 50 }
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
       ]
     }
-  ]
+  ],
+  "year": 2024
 }
