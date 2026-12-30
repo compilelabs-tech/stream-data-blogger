@@ -1,0 +1,111 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Season 3",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "Season 4",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s4",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "label": "Season 5",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s5",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "label": "Only Murders in London",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s6",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "only-murders-in-the-building-107113",
+  "tmdbId": 107113,
+  "title": "Only Murders in the Building",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+  "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+  ],
+  "year": 2021
+}

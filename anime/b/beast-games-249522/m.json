@@ -1,0 +1,61 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Strong vs. Smart",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "World Champions",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "beast-games-249522",
+  "tmdbId": 249522,
+  "title": "Beast Games",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+  "genres": [
+    "Reality"
+  ],
+  "year": 2024
+}

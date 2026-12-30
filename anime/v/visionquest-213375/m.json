@@ -1,0 +1,30 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Miniseries",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "visionquest-213375",
+  "tmdbId": 213375,
+  "title": "VisionQuest",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+  "genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "year": 2026
+}

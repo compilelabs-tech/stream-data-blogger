@@ -1,0 +1,30 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 7,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "high-korea-under-the-influence-344317",
+  "tmdbId": 344317,
+  "title": "High Korea: Under the Influence",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+  "genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Season 3",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "house-of-the-dragon-94997",
+  "tmdbId": 94997,
+  "title": "House of the Dragon",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+  "genres": [
+    "Sci-Fi & Fantasy",
+    "Drama",
+    "Action & Adventure"
+  ],
+  "year": 2022
+}

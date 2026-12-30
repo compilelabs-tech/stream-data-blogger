@@ -1,0 +1,31 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "frisco-king-296244",
+  "tmdbId": 296244,
+  "title": "Frisco King",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+  ],
+  "year": 2026
+}

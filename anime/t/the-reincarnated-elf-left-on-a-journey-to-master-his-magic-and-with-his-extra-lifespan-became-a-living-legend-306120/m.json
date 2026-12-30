@@ -1,0 +1,31 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legend-306120",
+  "tmdbId": 306120,
+  "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
+  "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2027
+}

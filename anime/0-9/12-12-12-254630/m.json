@@ -1,0 +1,31 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "12-12-12-254630",
+  "tmdbId": 254630,
+  "title": "12 12 12",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+  "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+  ],
+  "year": 2026
+}

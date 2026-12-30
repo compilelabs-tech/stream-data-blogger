@@ -1,0 +1,31 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "nocturne-292741",
+  "tmdbId": 292741,
+  "title": "Nocturne",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "year": 2026
+}

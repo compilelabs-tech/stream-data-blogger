@@ -1,0 +1,46 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "stick-248830",
+  "tmdbId": 248830,
+  "title": "Stick",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "year": 2025
+}

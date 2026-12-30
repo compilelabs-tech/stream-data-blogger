@@ -1,0 +1,30 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 34,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "whispers-of-time-286160",
+  "tmdbId": 286160,
+  "title": "Whispers of Time",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "year": 2026
+}

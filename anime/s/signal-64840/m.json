@@ -1,0 +1,48 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Signal",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 16,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Signal: Part 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "signal-64840",
+  "tmdbId": 64840,
+  "title": "Signal",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "year": 2016
+}

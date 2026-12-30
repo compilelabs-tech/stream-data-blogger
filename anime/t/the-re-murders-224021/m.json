@@ -1,0 +1,47 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 5,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 6,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "the-re-murders-224021",
+  "tmdbId": 224021,
+  "title": "The Åre Murders",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+  "genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "year": 2025
+}

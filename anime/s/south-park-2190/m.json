@@ -1,0 +1,494 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 13,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 18,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Season 3",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 17,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "Season 4",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 17,
+      "dir": "s4",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "label": "Season 5",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s5",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "label": "Season 6",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 17,
+      "dir": "s6",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "label": "Season 7",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 15,
+      "dir": "s7",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "label": "Season 8",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s8",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "label": "Season 9",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s9",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "label": "Season 10",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s10",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "label": "Season 11",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s11",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "label": "Season 12",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s12",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "label": "Season 13",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s13",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "label": "Season 14",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s14",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "label": "Season 15",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s15",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "label": "Season 16",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s16",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "label": "Season 17",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s17",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "label": "Season 18",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s18",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "label": "Season 19",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s19",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "label": "Season 20",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s20",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "label": "Season 21",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s21",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "label": "Season 22",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s22",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "label": "Season 23",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s23",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "label": "Season 24",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 2,
+      "dir": "s24",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "label": "Season 25",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 6,
+      "dir": "s25",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "label": "Season 26",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 6,
+      "dir": "s26",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "label": "Season 27",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 5,
+      "dir": "s27",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "label": "Season 28",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 5,
+      "dir": "s28",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "label": "Season 29",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 6,
+      "dir": "s29",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "label": "Season 30",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 10,
+      "dir": "s30",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "south-park-2190",
+  "tmdbId": 2190,
+  "title": "South Park",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+  "genres": [
+    "Comedy",
+    "Animation"
+  ],
+  "year": 1997
+}

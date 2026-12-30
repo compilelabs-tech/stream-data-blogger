@@ -1,0 +1,47 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 13,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "the-detective-is-already-dead-117061",
+  "tmdbId": 117061,
+  "title": "The Detective Is Already Dead",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
+  "genres": [
+    "Animation",
+    "Mystery",
+    "Drama"
+  ],
+  "year": 2021
+}

@@ -1,0 +1,31 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Episode of Savanaclaw",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 8,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-342075",
+  "tmdbId": 342075,
+  "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+  "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2026
+}

@@ -1,0 +1,467 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "East Blue",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 61,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Whiskey Peak & Little Garden",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 16,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Drum Island",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "Alabasta",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 39,
+      "dir": "s4",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "label": "Dreams!, The Zenny Pirate Crew Sortie!, Beyond the Rainbow",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 13,
+      "dir": "s5",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "label": "Skypiea",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 52,
+      "dir": "s6",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "label": "G-8 & Long Ring Long Land",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 33,
+      "dir": "s7",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "label": "Water Seven",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 35,
+      "dir": "s8",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "label": "Enies Lobby",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 73,
+      "dir": "s9",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "label": "Thriller Bark",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 45,
+      "dir": "s10",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "label": "Sabaody Archipelago",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 26,
+      "dir": "s11",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "label": "Amazon Lily",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s12",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "label": "Impel Down & Marineford",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 101,
+      "dir": "s13",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        },
+        {
+          "label": "101 - 150",
+          "file": "03.json",
+          "start": 101,
+          "end": 150
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "label": "Fishman Island",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 58,
+      "dir": "s14",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "label": "Punk Hazard",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 62,
+      "dir": "s15",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "label": "Dressrosa",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 50,
+      "dir": "s16",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "label": "Dressrosa (2)",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 56,
+      "dir": "s17",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "label": "Zou",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 55,
+      "dir": "s18",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "label": "Whole Cake Island",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 74,
+      "dir": "s19",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "label": "Levely Arc",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s20",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "label": "Wano Country Arc",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 197,
+      "dir": "s21",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        },
+        {
+          "label": "101 - 150",
+          "file": "03.json",
+          "start": 101,
+          "end": 150
+        },
+        {
+          "label": "151 - 200",
+          "file": "04.json",
+          "start": 151,
+          "end": 200
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "label": "Egghead",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 67,
+      "dir": "s22",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "label": "Elbaph",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 25,
+      "dir": "s23",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "one-piece-37854",
+  "tmdbId": 37854,
+  "title": "One Piece",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+  "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Animation"
+  ],
+  "year": 1999
+}

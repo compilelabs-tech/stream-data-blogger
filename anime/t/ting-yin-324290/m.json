@@ -1,0 +1,29 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 24,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "ting-yin-324290",
+  "tmdbId": 324290,
+  "title": "Ting Yin",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/9rmKHQ7XEDJUCJM5hr9VdZbZ2ve.jpg",
+  "genres": [
+    "Drama"
+  ],
+  "year": 2026
+}

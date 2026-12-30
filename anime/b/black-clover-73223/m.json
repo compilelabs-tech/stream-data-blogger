@@ -1,0 +1,65 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 170,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        },
+        {
+          "label": "101 - 150",
+          "file": "03.json",
+          "start": 101,
+          "end": 150
+        },
+        {
+          "label": "151 - 200",
+          "file": "04.json",
+          "start": 151,
+          "end": 200
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 26,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "black-clover-73223",
+  "tmdbId": 73223,
+  "title": "Black Clover",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+  "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2017
+}
