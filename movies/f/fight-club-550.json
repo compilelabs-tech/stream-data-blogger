@@ -1,7 +1,7 @@
 {
   "tmdbId": 550,
   "title": "Fight Club",
-  "poster": "",
+  "poster": "https://www.themoviedb.org/t/p/w600_and_h900_face/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
   "genres": ["Drama", "Thriller"],
   "sources": { "nxsha": "550" },
   "downloads": {}
