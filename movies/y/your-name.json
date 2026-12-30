@@ -1,8 +1,0 @@
-{
-  "tmdbId": 372058,
-  "title": "Your Name",
-  "poster": "",
-  "genres": ["Romance", "Drama"],
-  "sources": { "srv1": "yn-embed-id" },
-  "downloads": { "1080p": "https://dl.example/yn-1080" }
-}

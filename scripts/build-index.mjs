@@ -23,6 +23,7 @@ function walk(dir, out = []) {
 }
 
 function addEntry(item, genres = []) {
+  if (!String(item.poster || "").trim()) return;
   const shard = getShard(item.slug);
   searchBuckets[shard].push({
     t: item.title,
