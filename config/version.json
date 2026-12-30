@@ -1,13 +1,5 @@
 {
-  "version": "2026.12.31",
-  "defaultServer": "nxsha",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/compilelabs-tech/stream-data-blogger@main",
-  "servers": {
-    "nxsha": {
-      "label": "Nxsha",
-      "moviePrefix": "https://nxsha.space/embed/movie/",
-      "tvPrefix": "https://nxsha.space/embed/tv/"
-    }
-  },
-  "adsEnabled": false
+  "site": "2026.12.31",
+  "anime/s/solo-leveling-127532": 1767110400,
+  "movies/f/fight-club-550": 1767110400
 }

@@ -1,0 +1,13 @@
+{
+    "version":  "2026.12.31",
+    "defaultServer":  "nxsha",
+    "cdnBase":  "https://cdn.jsdelivr.net/gh/compilelabs-tech/stream-data-blogger@main",
+    "servers":  {
+                    "nxsha":  {
+                                  "label":  "Nxsha",
+                                  "moviePrefix":  "https://nxsha.space/embed/movie/",
+                                  "tvPrefix":  "https://nxsha.space/embed/tv/"
+                              }
+                },
+    "adsEnabled":  false
+}
