@@ -1,0 +1,190 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Season 3",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "Season 4",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s4",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "label": "Season 5",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s5",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "label": "Season 6",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s6",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "label": "Season 7",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s7",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "label": "Season 8",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s8",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "label": "Season 9",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 14,
+      "dir": "s9",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "label": "Season 10",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s10",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "label": "Season 11",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s11",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "shameless-34307",
+  "tmdbId": 34307,
+  "title": "Shameless",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "year": 2011
+}

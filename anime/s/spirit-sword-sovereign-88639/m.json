@@ -1,0 +1,109 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 660,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        },
+        {
+          "label": "101 - 150",
+          "file": "03.json",
+          "start": 101,
+          "end": 150
+        },
+        {
+          "label": "151 - 200",
+          "file": "04.json",
+          "start": 151,
+          "end": 200
+        },
+        {
+          "label": "201 - 250",
+          "file": "05.json",
+          "start": 201,
+          "end": 250
+        },
+        {
+          "label": "251 - 300",
+          "file": "06.json",
+          "start": 251,
+          "end": 300
+        },
+        {
+          "label": "301 - 350",
+          "file": "07.json",
+          "start": 301,
+          "end": 350
+        },
+        {
+          "label": "351 - 400",
+          "file": "08.json",
+          "start": 351,
+          "end": 400
+        },
+        {
+          "label": "401 - 450",
+          "file": "09.json",
+          "start": 401,
+          "end": 450
+        },
+        {
+          "label": "451 - 500",
+          "file": "10.json",
+          "start": 451,
+          "end": 500
+        },
+        {
+          "label": "501 - 550",
+          "file": "11.json",
+          "start": 501,
+          "end": 550
+        },
+        {
+          "label": "551 - 600",
+          "file": "12.json",
+          "start": 551,
+          "end": 600
+        },
+        {
+          "label": "601 - 650",
+          "file": "13.json",
+          "start": 601,
+          "end": 650
+        },
+        {
+          "label": "651 - 700",
+          "file": "14.json",
+          "start": 651,
+          "end": 700
+        }
+      ]
+    }
+  ],
+  "id": "spirit-sword-sovereign-88639",
+  "tmdbId": 88639,
+  "title": "Spirit Sword Sovereign",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/oUxi7LUppbzgiRe9u1QIIe5YZKS.jpg",
+  "genres": [
+    "Sci-Fi & Fantasy",
+    "Animation",
+    "Action & Adventure"
+  ],
+  "year": 2019
+}
