@@ -81,6 +81,9 @@ for (const file of walk(path.join(root, "movies"))) {
 
 fs.mkdirSync(path.join(root, "index/search"), { recursive: true });
 fs.mkdirSync(path.join(root, "index/genres"), { recursive: true });
+for (const f of fs.readdirSync(path.join(root, "index/genres"))) {
+  if (f.endsWith(".json")) fs.unlinkSync(path.join(root, "index/genres", f));
+}
 
 for (const shard of shards) {
   fs.writeFileSync(
