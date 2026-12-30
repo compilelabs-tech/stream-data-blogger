@@ -1,4 +1,4 @@
-# stream-data-blogger (data-repo only)
+# stream-data-blogger
 
 Sharded static JSON data repository for the Blogger anime, TV show, and movie streaming/index platform.
 
