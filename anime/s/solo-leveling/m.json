@@ -1,0 +1,21 @@
+{
+  "id": "solo-leveling",
+  "tmdbId": 127532,
+  "title": "Solo Leveling",
+  "type": "tv",
+  "poster": "",
+  "genres": ["Action", "Fantasy"],
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "completed",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        { "label": "1 - 12", "file": "01.json", "start": 1, "end": 12 }
+      ]
+    }
+  ]
+}
