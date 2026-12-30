@@ -1,0 +1,111 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Phantom Blood & Battle Tendency",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 26,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Stardust Crusaders",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 48,
+      "dir": "s2",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Diamond Is Unbreakable",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 39,
+      "dir": "s3",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "Golden Wind",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 39,
+      "dir": "s4",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "label": "STONE OCEAN",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 38,
+      "dir": "s5",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "label": "STEEL BALL RUN",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 24,
+      "dir": "s6",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "jojo-s-bizarre-adventure-45790",
+  "tmdbId": 45790,
+  "title": "JoJo's Bizarre Adventure",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+  "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2012
+}
