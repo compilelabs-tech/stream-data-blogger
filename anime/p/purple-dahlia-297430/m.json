@@ -1,0 +1,36 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "purple-dahlia-297430",
+  "tmdbId": 297430,
+  "title": "Purple Dahlia",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/26EALpY7vBaaboL9YE9HMopp5LE.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+  "overview": "At the lowest point in her life, businesswoman Xin Lihua crosses paths with the younger Qiu Yue. His persistent advances and subtle tests stir emotions she can hardly contain. When their secret relationship comes to light, it sends shockwaves through her life. Faced with fierce opposition from those around her, Lihua defies them all, openly embracing her love for Qiu Yue and refusing to let others dictate her fate. But when the secrets behind Qiu Yue's true identity begin to unravel, Lihua, once again betrayed, decides to turn him into a pawn in her game, using him to reclaim control of her own life. Yet Qiu Yue has already fallen for her amid their constant push and pull. What began as a calculated approach has gradually blossomed into an uncontrollable passion. Caught between love and ambition, the two become entangled in a turbulent game of desire, betrayal, and conflicting interests, unable to break free from each other.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-24",
+  "genres": [
+    "Drama"
+  ],
+  "year": 2026
+}

@@ -1,0 +1,38 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 15,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "star-gate-281235",
+  "tmdbId": 281235,
+  "title": "Star Gate",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3HH4S35j6R2OmYAN3rWVBCdg9ov.jpg",
+  "overview": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-31",
+  "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2026
+}

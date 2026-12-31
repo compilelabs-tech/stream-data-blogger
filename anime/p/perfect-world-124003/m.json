@@ -1,0 +1,73 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 338,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        },
+        {
+          "label": "51 - 100",
+          "file": "02.json",
+          "start": 51,
+          "end": 100
+        },
+        {
+          "label": "101 - 150",
+          "file": "03.json",
+          "start": 101,
+          "end": 150
+        },
+        {
+          "label": "151 - 200",
+          "file": "04.json",
+          "start": 151,
+          "end": 200
+        },
+        {
+          "label": "201 - 250",
+          "file": "05.json",
+          "start": 201,
+          "end": 250
+        },
+        {
+          "label": "251 - 300",
+          "file": "06.json",
+          "start": 251,
+          "end": 300
+        },
+        {
+          "label": "301 - 350",
+          "file": "07.json",
+          "start": 301,
+          "end": 350
+        }
+      ]
+    }
+  ],
+  "id": "perfect-world-124003",
+  "tmdbId": 124003,
+  "title": "Perfect World",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/4p7aGtF4eZLtCFVLdTKAqLb9UMf.jpg",
+  "overview": "Born into a unique world where villages fight to gain power and control, the main character, Shi Hao, is a genius blessed by the heavens born under the poorest of conditions. His clan, however, has a mysterious past. To rise up and become the genius he is meant to be, the clan goes through every effort to aid his cultivation as they battle through fanatical monsters and engage in power struggles with other clans. His journey will bring him through unknown lands until he is able to become a person that can truly shake the world.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2021-04-23",
+  "genres": [
+    "Animation",
+    "Action & Adventure"
+  ],
+  "year": 2021
+}

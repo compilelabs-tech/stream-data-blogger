@@ -1,0 +1,37 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "anime",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "even-the-student-council-has-its-holes-283938",
+  "tmdbId": 283938,
+  "title": "Even the Student Council Has Its Holes!",
+  "type": "anime",
+  "poster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+  "overview": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
+  "original_language": "ja",
+  "origin_country": [
+    "JP"
+  ],
+  "air_date": "2026-10-04",
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "year": 2026
+}

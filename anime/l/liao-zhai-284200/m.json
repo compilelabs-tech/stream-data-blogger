@@ -1,0 +1,37 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 40,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "liao-zhai-284200",
+  "tmdbId": 284200,
+  "title": "Liao Zhai",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/SLUwjcKFz8y7zGfjlYSPFNJXyC.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
+  "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-16",
+  "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2026
+}

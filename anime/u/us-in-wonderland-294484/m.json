@@ -1,0 +1,36 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 18,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "us-in-wonderland-294484",
+  "tmdbId": 294484,
+  "title": "Us in Wonderland",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
+  "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-24",
+  "genres": [
+    "Mystery"
+  ],
+  "year": 2026
+}

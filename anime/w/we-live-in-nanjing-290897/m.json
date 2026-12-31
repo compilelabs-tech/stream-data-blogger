@@ -1,0 +1,36 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 12,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "we-live-in-nanjing-290897",
+  "tmdbId": 290897,
+  "title": "We Live in Nanjing",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+  "overview": "In 2045, Nanjing is a post-apocalyptic city reclaimed by the wilderness. Banxia uses a 725 shortwave radio to search for other survivors. In 2024, high school student Bai Yang unexpectedly picks up her signal and discovers that she is from the future. Communicating across time, they face the challenges of surviving the apocalypse.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-31",
+  "genres": [
+    "Sci-Fi & Fantasy"
+  ],
+  "year": 2026
+}

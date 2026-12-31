@@ -1,0 +1,36 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Limited Series",
+      "type": "tv",
+      "status": "ongoing",
+      "totalEpisodes": 22,
+      "dir": "s1",
+      "batches": [
+        {
+          "label": "1 - 50",
+          "file": "01.json",
+          "start": 1,
+          "end": 50
+        }
+      ]
+    }
+  ],
+  "id": "tantara-256726",
+  "tmdbId": 256726,
+  "title": "Tantara",
+  "type": "tv",
+  "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+  "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+  "original_language": "ko",
+  "origin_country": [
+    "KR"
+  ],
+  "air_date": "2026-12-11",
+  "genres": [
+    "Drama"
+  ],
+  "year": 2026
+}
