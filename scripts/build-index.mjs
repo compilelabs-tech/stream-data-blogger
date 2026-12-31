@@ -66,6 +66,7 @@ function addEntry(item, genres = [], versionMap = {}) {
     k: item.kind || (item.type === "movie" ? "movie" : "tv"),
     st: normStatus(item.status) || (item.type === "movie" ? "Movie" : "")
   };
+  if (item.backdrop) entry.bd = item.backdrop;
   if (item.year) entry.yr = Number(item.year) || String(item.year);
   if (item.seasons) entry.sc = Number(item.seasons) || 0;
   if (item.episodes) entry.ec = Number(item.episodes) || 0;
@@ -89,14 +90,14 @@ for (const file of walk(path.join(root, "anime"))) {
   const seasons = Array.isArray(meta.seasons) ? meta.seasons : [];
   const episodes = seasons.reduce((n, s) => n + (Number(s && s.totalEpisodes) || 0), 0);
   const kind = meta.type === "anime" ? "anime" : "tv";
-  addEntry({ slug: meta.id, title: meta.title, poster: meta.poster, type: "tv", kind, status: meta.status || statusFromSeasons(meta.seasons), year: meta.year, seasons: seasons.length, episodes }, meta.genres, versionMap);
+  addEntry({ slug: meta.id, title: meta.title, poster: meta.poster, backdrop: meta.backdrop, type: "tv", kind, status: meta.status || statusFromSeasons(meta.seasons), year: meta.year, seasons: seasons.length, episodes }, meta.genres, versionMap);
 }
 
 for (const file of walk(path.join(root, "movies"))) {
   if (!file.endsWith(".json")) continue;
   const movie = JSON.parse(fs.readFileSync(file, "utf8"));
   const slug = path.basename(file, ".json");
-  addEntry({ slug, title: movie.title, poster: movie.poster, type: "movie", kind: "movie", status: movie.status || "Movie", year: movie.year }, movie.genres, versionMap);
+  addEntry({ slug, title: movie.title, poster: movie.poster, backdrop: movie.backdrop, type: "movie", kind: "movie", status: movie.status || "Movie", year: movie.year }, movie.genres, versionMap);
 }
 
 fs.mkdirSync(path.join(root, "index/search"), { recursive: true });
