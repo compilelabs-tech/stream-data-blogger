@@ -27,5 +27,12 @@
     "Drama",
     "Comedy"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+  "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-12-18"
 }

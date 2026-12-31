@@ -2,8 +2,18 @@
   "tmdbId": 1248832,
   "title": "Digger",
   "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-  "genres": [],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+  "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-09-28"
 }

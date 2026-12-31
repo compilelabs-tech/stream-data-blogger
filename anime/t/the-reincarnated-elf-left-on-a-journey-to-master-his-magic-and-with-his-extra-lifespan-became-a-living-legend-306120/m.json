@@ -27,5 +27,12 @@
     "Action & Adventure",
     "Sci-Fi & Fantasy"
   ],
-  "year": 2027
+  "year": 2027,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+  "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
+  "original_language": "ja",
+  "origin_country": [
+    "JP"
+  ],
+  "air_date": "2027-01-07"
 }

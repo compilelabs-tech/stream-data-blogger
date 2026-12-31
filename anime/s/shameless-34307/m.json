@@ -186,5 +186,12 @@
     "Drama",
     "Comedy"
   ],
-  "year": 2011
+  "year": 2011,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
+  "overview": "Chicagoan Frank Gallagher is the proud single dad of six smart, industrious, independent kids, who without him would be... perhaps better off. When Frank's not at the bar spending what little money they have, he's passed out on the floor. But the kids have found ways to grow up in spite of him. They may not be like any family you know, but they make no apologies for being exactly who they are.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2011-01-09"
 }

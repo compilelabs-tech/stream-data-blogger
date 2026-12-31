@@ -27,5 +27,12 @@
     "Action & Adventure",
     "Sci-Fi & Fantasy"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
+  "overview": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+  "original_language": "ja",
+  "origin_country": [
+    "JP"
+  ],
+  "air_date": "2026-12-23"
 }

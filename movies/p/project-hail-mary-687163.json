@@ -2,8 +2,19 @@
   "tmdbId": 687163,
   "title": "Project Hail Mary",
   "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-  "genres": [],
+  "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+  "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-03-15"
 }

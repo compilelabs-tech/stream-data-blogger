@@ -490,5 +490,12 @@
     "Comedy",
     "Animation"
   ],
-  "year": 1997
+  "year": 1997,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+  "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "1997-08-13"
 }

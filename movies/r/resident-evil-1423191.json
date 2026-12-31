@@ -2,8 +2,19 @@
   "tmdbId": 1423191,
   "title": "Resident Evil",
   "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-  "genres": [],
+  "genres": [
+    "Horror",
+    "Science Fiction",
+    "Adventure"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+  "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-09-16"
 }

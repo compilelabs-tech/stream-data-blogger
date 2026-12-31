@@ -2,8 +2,20 @@
   "tmdbId": 1084244,
   "title": "Toy Story 5",
   "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-  "genres": [],
+  "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Adventure"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+  "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-06-17"
 }

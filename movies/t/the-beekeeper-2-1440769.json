@@ -2,8 +2,20 @@
   "tmdbId": 1440769,
   "title": "The Beekeeper 2",
   "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2027
+  "year": 2027,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
+  "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+  "original_language": "en",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "air_date": "2027-01-13"
 }

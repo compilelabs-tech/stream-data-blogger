@@ -106,5 +106,12 @@
     "Drama",
     "Comedy"
   ],
-  "year": 2020
+  "year": 2020,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+  "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2020-10-02"
 }

@@ -57,5 +57,12 @@
   "genres": [
     "Reality"
   ],
-  "year": 2024
+  "year": 2024,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+  "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2024-12-19"
 }

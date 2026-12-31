@@ -26,5 +26,12 @@
     "Drama",
     "Family"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
+  "overview": "In 1978 China, a boy struck by a rusted sickle, leaving him mentally impaired, grows up to share a decades-long journey with a compassionate woman, defying hardships and inspiring others to rediscover life’s meaning.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-28"
 }

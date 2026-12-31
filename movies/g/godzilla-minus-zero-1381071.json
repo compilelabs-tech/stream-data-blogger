@@ -2,8 +2,19 @@
   "tmdbId": 1381071,
   "title": "Godzilla Minus Zero",
   "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-  "genres": [],
+  "genres": [
+    "Science Fiction",
+    "Horror",
+    "Action"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "original_language": "ja",
+  "origin_country": [
+    "JP"
+  ],
+  "air_date": "2026-11-03"
 }

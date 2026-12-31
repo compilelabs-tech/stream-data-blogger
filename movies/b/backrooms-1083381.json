@@ -2,8 +2,19 @@
   "tmdbId": 1083381,
   "title": "Backrooms",
   "poster": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-  "genres": [],
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Science Fiction"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+  "overview": "A strange doorway appears in the basement of a furniture showroom.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-05-27"
 }

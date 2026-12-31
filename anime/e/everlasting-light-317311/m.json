@@ -25,5 +25,12 @@
   "genres": [
     "Drama"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/5W50rA9nzknbibbb5kfE1J9fL1d.jpg",
+  "overview": "Trapped in a romance built on lies, a secret-keeping Beta assistant and a volatile Alpha celebrity fight family schemes to save their love.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-30"
 }

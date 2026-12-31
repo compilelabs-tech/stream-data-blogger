@@ -25,5 +25,12 @@
   "genres": [
     "Drama"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ktevMliuLAJSZZEkc6Yv2pQOHkT.jpg",
+  "overview": "Chu Tingyin rises from obscurity to the imperial throne with Shen Nianzhang at her side as they battle political intrigue to bring peace to a fractured empire.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-30"
 }

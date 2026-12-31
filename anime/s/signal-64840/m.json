@@ -44,5 +44,12 @@
     "Sci-Fi & Fantasy",
     "Drama"
   ],
-  "year": 2016
+  "year": 2016,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+  "overview": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+  "original_language": "ko",
+  "origin_country": [
+    "KR"
+  ],
+  "air_date": "2016-01-22"
 }

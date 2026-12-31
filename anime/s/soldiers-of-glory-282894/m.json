@@ -5,7 +5,7 @@
       "label": "Season 1",
       "type": "tv",
       "status": "ongoing",
-      "totalEpisodes": 12,
+      "totalEpisodes": 14,
       "dir": "s1",
       "batches": [
         {
@@ -25,5 +25,12 @@
   "genres": [
     "Drama"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/hYSTy2MTA8GpRUV8B1zz4Eb5VEQ.jpg",
+  "overview": "After military reforms, tank soldier Han Jialiang and army pilot Lu Yihang lead a combined combat unit. Through intense battles and challenges, they push forward to forge a new, modern fighting force.",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2026-12-29"
 }

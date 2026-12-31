@@ -57,5 +57,12 @@
   "genres": [
     "Drama"
   ],
-  "year": 2025
+  "year": 2025,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+  "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2025-01-09"
 }

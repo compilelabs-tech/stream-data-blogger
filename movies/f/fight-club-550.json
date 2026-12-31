@@ -1,7 +1,7 @@
 {
   "tmdbId": 550,
   "title": "Fight Club",
-  "poster": "https://www.themoviedb.org/t/p/w600_and_h900_face/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
   "genres": [
     "Drama",
     "Thriller"
@@ -10,5 +10,12 @@
     "nxsha": "550"
   },
   "downloads": {},
-  "year": 1999
+  "year": 1999,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+  "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "1999-10-15"
 }

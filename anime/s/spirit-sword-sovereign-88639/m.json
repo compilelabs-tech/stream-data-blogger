@@ -105,5 +105,12 @@
     "Animation",
     "Action & Adventure"
   ],
-  "year": 2019
+  "year": 2019,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/f4doERlltpAOUw3Rg2Hjp7LJZA0.jpg",
+  "overview": "",
+  "original_language": "zh",
+  "origin_country": [
+    "CN"
+  ],
+  "air_date": "2019-01-15"
 }

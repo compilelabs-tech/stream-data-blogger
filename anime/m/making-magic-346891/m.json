@@ -25,5 +25,12 @@
   "genres": [
     "Documentary"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/5OGoOp2jyGU5Hjorysqk4NFENam.jpg",
+  "overview": "An exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher’s Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-12-28"
 }

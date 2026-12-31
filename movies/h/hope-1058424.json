@@ -2,8 +2,19 @@
   "tmdbId": 1058424,
   "title": "Hope",
   "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-  "genres": [],
+  "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Action"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+  "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+  "original_language": "ko",
+  "origin_country": [
+    "KR"
+  ],
+  "air_date": "2026-07-15"
 }

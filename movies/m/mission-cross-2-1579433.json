@@ -2,8 +2,18 @@
   "tmdbId": 1579433,
   "title": "Mission: Cross 2",
   "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
   "sources": {},
   "downloads": {},
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+  "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+  "original_language": "ko",
+  "origin_country": [
+    "KR"
+  ],
+  "air_date": "2026-12-25"
 }

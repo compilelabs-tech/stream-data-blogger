@@ -58,5 +58,13 @@
     "Crime",
     "Drama"
   ],
-  "year": 2025
+  "year": 2025,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+  "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+  "original_language": "en",
+  "origin_country": [
+    "GB",
+    "US"
+  ],
+  "air_date": "2025-03-30"
 }

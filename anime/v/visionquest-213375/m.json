@@ -26,5 +26,12 @@
     "Sci-Fi & Fantasy",
     "Drama"
   ],
-  "year": 2026
+  "year": 2026,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+  "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+  "original_language": "en",
+  "origin_country": [
+    "US"
+  ],
+  "air_date": "2026-10-13"
 }

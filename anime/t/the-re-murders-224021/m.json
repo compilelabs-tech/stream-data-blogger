@@ -43,5 +43,12 @@
     "Crime",
     "Mystery"
   ],
-  "year": 2025
+  "year": 2025,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/jTR4on48eFFDwrwW3vKxZ5VNIoC.jpg",
+  "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+  "original_language": "sv",
+  "origin_country": [
+    "SE"
+  ],
+  "air_date": "2025-02-06"
 }
